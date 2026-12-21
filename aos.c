@@ -309,7 +309,7 @@ do
 {
 	//Displays menu in order of functions
 printf("1 - First Come First Served (FCFS) Scheduler");
-printf("\n2 - Shortest Job First (SJF) Secheduler");
+printf("\n2 - Shortest Job First (SJF) Scheduler");
 printf("\n3 - Round Robin (RR) Scheduler");
 printf("\n4 - Quit");
 printf("\nEnter a selection: ");
